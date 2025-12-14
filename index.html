@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Cancer Awareness & Support - A community of hope, strength, and solidarity" />
+    <title>Cancer Awareness & Support</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+
+    
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-ribbon"></i>
+                <span>Cancer Awareness & Support</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#symptoms" class="nav-link">Symptoms</a></li>
+                <li><a href="#inspiration" class="nav-link">Inspiration</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title">Cancer Awareness & Early Detection</h1>
+                <p class="hero-subtitle">Knowledge • Prevention • Hope</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get Support</a>
+                    <a href="#symptoms" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    
+    <section id="symptoms" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Common Cancer Symptoms</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Recognizing early symptoms can save lives.</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-stethoscope"></i></div>
+                    <h3>Unexplained Weight Loss</h3>
+                    <p>Sudden loss of 10+ pounds can signal cancer.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-thermometer-half"></i></div>
+                    <h3>Persistent Fever</h3>
+                    <p>Long-lasting fever can indicate blood cancers.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-tired"></i></div>
+                    <h3>Extreme Fatigue</h3>
+                    <p>Fatigue that doesn’t improve with rest is serious.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-user-md"></i></div>
+                    <h3>Skin Changes</h3>
+                    <p>New moles or skin color changes need evaluation.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-pills"></i></div>
+                    <h3>Persistent Pain</h3>
+                    <p>Unexplained continuous pain may require testing.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon"><i class="fas fa-dna"></i></div>
+                    <h3>Bowel Habit Changes</h3>
+                    <p>Changes in stool may indicate colorectal cancer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="10000">0</div>
+                    <div class="stat-label">Lives Touched</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Support Groups</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="24">0</div>
+                    <div class="stat-label">Hours Available</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">Success Rate (%)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="inspiration" class="inspiration">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Daily Inspiration</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Words of hope and strength.</p>
+            </div>
+
+            <div class="quote-container">
+                <div class="quote-card" id="quoteCard">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+
+                    <div class="quote-content">
+                        <p class="quote-text" id="quoteText">Loading...</p>
+                        <p class="quote-author" id="quoteAuthor"></p>
+                    </div>
+
+                    <div class="quote-icon quote-icon-right">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                </div>
+
+                <button class="btn btn-refresh" id="refreshQuote">
+                    <i class="fas fa-sync-alt"></i> New Quote
+                </button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Reach Out to Us</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">We are here to help you anytime.</p>
+            </div>
+
+            <div class="contact-wrapper">
+
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>We are always here to listen.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Helpline</h4>
+                                <p>9321745750</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>vishwakarmagaurav090@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Availability</h4>
+                                <p>24/7 Support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label>Your Name *</label>
+                            <input type="text" id="name" class="form-input" required />
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Your Email *</label>
+                            <input type="email" id="email" class="form-input" required />
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Your Message *</label>
+                            <textarea id="message" class="form-input" rows="6" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-submit" id="submitBtn">
+                            Send Message
+                        </button>
+                    </form>
+
+                    <div class="form-message" id="formMessage"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Cancer Awareness & Support. All rights reserved.</p>
+        </div>
+    </footer>
+
+    
+    <script src="main.js"></script>
+</body>
+
+</html>
